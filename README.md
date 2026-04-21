@@ -1,7 +1,5 @@
 # GitHub-Organization-Repository-Setup
 
-# GitHub Organization & Repository Setup
-
 This section demonstrates how to create a GitHub organization, generate authentication credentials, clone a repository, and push code.
 
 ---------------------------------------------------------------------------------------------------------
